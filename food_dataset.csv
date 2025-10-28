@@ -1,0 +1,21 @@
+name,cuisine,type,age_group,spiciness,desc
+Butter Chicken,Indian,Non-Vegetarian,Adult,1,"Creamy, aromatic chicken curry loved across India."
+Paneer Tikka,Indian,Vegetarian,Teen,2,Grilled cubes of marinated paneer with spices.
+Chole Bhature,Indian,Vegetarian,Adult,3,Classic North Indian spicy chickpea curry with fluffy bread.
+Mutton Biryani,Indian,Non-Vegetarian,Adult,3,Aromatic rice and mutton biryani with strong spices.
+Masala Dosa,Indian,Vegan,Child,2,Crispy rice crepe filled with spiced potatoes.
+Margherita Pizza,Italian,Vegetarian,Child,1,"Classic pizza with tomatoes, mozzarella, and basil."
+Pasta Alfredo,Italian,Vegetarian,Senior,1,"Rich, creamy pasta dish from Rome."
+Chicken Parmigiana,Italian,Non-Vegetarian,Teen,2,Breaded chicken breast with tomato sauce and cheese.
+Pasta Primavera,Italian,Vegan,Adult,2,Pasta with fresh vegetables and olive oil.
+Tiramisu,Italian,Vegetarian,Senior,1,Coffee-flavored Italian dessert with mascarpone.
+Kung Pao Chicken,Chinese,Non-Vegetarian,Adult,3,Spicy stir-fried chicken with peanuts and vegetables.
+Veg Hakka Noodles,Chinese,Vegan,Teen,2,Stir-fried noodles loaded with vegetables.
+Spring Rolls,Chinese,Vegan,Child,1,Crispy rolls stuffed with vegetables.
+Fried Rice,Chinese,Vegetarian,Teen,2,Rice stir-fried with veggies and eggs.
+Sweet Corn Soup,Chinese,Vegetarian,Senior,1,Mild soup with sweet corn and vegetables.
+Dal Tadka,Indian,Vegan,Senior,2,Simple Indian lentil dish with tempered spices.
+Caprese Salad,Italian,Vegetarian,Adult,1,"Salad with tomatoes, mozzarella, and basil."
+Egg Fried Rice,Chinese,Vegetarian,Adult,2,Rice stir-fried with eggs and vegetables.
+Aloo Gobi,Indian,Vegan,Child,1,Mild potato and cauliflower curry.
+Chicken Manchurian,Chinese,Non-Vegetarian,Teen,3,Spicy Indo-Chinese chicken dish.
